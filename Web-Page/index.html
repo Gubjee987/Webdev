@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Document</title>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="flex items-center justify-between bg-gray-900 text-white">
+      <div class="max-w-7xl mx-auto flex items-center justify-between w-full">
+        <div class="w-24 h-24 flex items-center justify-center">
+          <img src="dt.webp" alt="Blog Title" />
+        </div>
+        <div class="flex space-x-6">
+          <p>Home</p>
+          <p>FIFA 2026</p>
+          <p>About Us</p>
+          <p>Contact</p>
+          <p>History</p>
+        </div>
+      </div>
+    </nav>
+
+
+    <!-- Main Content -->
+
+    <div class="relative bg-cover bg-center overflow-hidden">
+        <!-- Image -->
+         <div class="absolute inset-0 w-full h-full">
+            <img src="5.png" alt-"Main Image" />
+         </div>
+
+         <div class="absolute inset-0 bg-black/50"></div>
+         <!-- Form -->
+          <div
+            class="relative z-10 flex items-center min-h screen max-w-7xl mx-auto px-6 py-12"
+          >
+            <!-- Grid: left text + right form (responsive) -->
+            <div class="grid grid-cols-1 mdgrid-cols-2 gap-10 items-center w-full">
+                <!-- Left side: messaging -->
+                <div class="text-white space-y-4">
+                    <h1 class="text-4x1 font-extrahold drop-shadow-lg">Hello World</h1>
+                    <p class="text-lg text-[#dbbc69] font-medium drop-shadow-md">
+                        Welcome to the official FIFA 2026 hub.
+                    </p>
+                    <p class="text-sm text-gray-200 max-w-lg drop-shadow">
+                        Experience the thrill of the world's greatest tournament. Stay
+                        tuned for schedules, history, and exclusive updates.
+                    </p>
+                    <!-- Decorative Hint-->
+                    <div class="flex items-center gap-2 pt-2">
+                        <span class="inline-block w-8 h-1 bg-[#dbbc69]"></span>
+                        <span class="text-xs uppercase tracking-wider text-[#dbbc69]"
+                          >#RoadTo2026</span
+                          >
+                    </div>
+                </div>
+
+                <!-- Right side: card / form (glass effect) -->
+                <div
+                  class="w-full max-w-md mx-auto rounded-2x1 p-6 backdrop-blur-md bg-white/10 border border-white/20 shadow-2x1"
+                >
+                
+                 <h2
+                   class="text-2xl font-bold text-white mb-6 text-center drop-shadow"
+                   >
+                   Get in Touch
+                </h2>
+              <form
+              class="space-y-5"
+              onsubmit="
+                event.preventDefault();
+                alert('Thanks for your interest!');
+              "
+            >
+              <!-- Name -->
+              <div>
+                <label class="block text-sm font-medium text-[#dbbc69] mb-1"
+                  >Full Name</label
+                >
+                <input
+                  type="text"
+                  placeholder="Enter your name"
+                  class="w-full px-4 py-3 rounded-xl bg-white/20 backdrop-blur-sm border border-white/30 text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-[#dbbc69] focus:border-transparent transition"
+                />
+              </div>
+              <!-- Phone -->
+              <div>
+                <label class="block text-sm font-medium text-[#dbbc69] mb-1"
+                  >Phone Number</label
+                >
+                <input
+                  type="tel"
+                  placeholder="Enter your phone number"
+                  class="w-full px-4 py-3 rounded-xl bg-white/20 backdrop-blur-sm border border-white/30 text-white placeholder-gray-300 focus:outline-none focus:ring-2 focus:ring-[#dbbc69] focus:border-transparent transition"
+                />
+              </div>
+              <!-- Submit -->
+              <div>
+                <button 
+                  type="submit"
+                  class="w-full py-3 px-6 rounded-xl bg-[#dbbc69] text-blue-900 font-bold text-lg hover:bg-[#e8cd7e] transition duration-200 shadow-lg hover:shadow-[#dbbc69]/30 cursor-pointer"
+                >
+                  Submit
+                </button>
+              </div>
+              <p class="text-xs text-center text-gray-300 pt-1">
+                We'll contact you with FIFA 2026 updates.
+              </p>
+            </form>
+            </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

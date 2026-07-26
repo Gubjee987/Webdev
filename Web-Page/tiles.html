@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Tiled Hover List</title>
+    <style>
+        /* Base styles optimized for MOBILE first (Vertical layout) */
+        .tile-container {
+            display: flex;
+            flex-direction: column; /* Stacks items vertically on phone */
+            gap: 16px;              /* Space between tiles */
+            padding: 20px;
+            width: 100%;
+            max-width: 1280px;
+            margin-left: auto;
+            margin-right: auto;
+            box-sizing: border-box;
+        }
+
+        .tile-item {
+            display: flex;
+            flex-direction: column; /* Number sits above text on mobile */
+            gap: 8px;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            border: 1px solid #eeeeee;
+        }
+
+        .tile-number {
+            font-size: 28px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .tile-text {
+            font-size: 15px;
+            font-weight: 500;
+            color: #555;
+            line-height: 1.4;
+        }
+
+        /* Hover effect turns the tile yellow */
+        .tile-item:hover {
+            background-color: #FFEB3B; /* Yellow color */
+            transform: translateY(-3px); /* Gentle lift effect */
+        }
+
+        /* MEDIA QUERY FOR PC (Screens wider than 768px) */
+        @media (min-width: 768px) {
+            .tile-container {
+                flex-direction: row; /* Switches layout to HORIZONTAL on PC */
+                justify-content: space-between;
+            }
+
+            .tile-item {
+                flex: 1;            /* Forces all tiles to be equal width */
+                flex-direction: column; /* Keeps content inside stacked neatly */
+                min-height: 120px;  /* Ensures unified height for the row */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="tile-container">
+        <!-- Tile 01 -->
+        <div class="tile-item">
+            <div class="tile-number">01</div>
+            <div class="tile-text">India's First Special Investment Region (SIR)</div>
+        </div>
+
+        <!-- Tile 02 -->
+        <div class="tile-item">
+            <div class="tile-number">02</div>
+            <div class="tile-text">Government-Planned Infrastructure</div>
+        </div>
+
+        <!-- Tile 03 -->
+        <div class="tile-item">
+            <div class="tile-number">03</div>
+            <div class="tile-text">India's First Semiconductor Hub</div>
+        </div>
+
+        <!-- Tile 04 -->
+        <div class="tile-item">
+            <div class="tile-number">04</div>
+            <div class="tile-text">Plug & Play Infrastructure</div>
+        </div>
+    </div>
+
+</body>
+</html>

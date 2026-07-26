@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Query</title>
+    <link rel="stylesheet" href="/Media-Query/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<style>
+    .section{
+        background-color: lightblue;
+        padding: 40px;
+        text-align: center;
+        font-size: 20px;
+    }
+
+    @media (max-width : 768px){
+        .section{
+            background-color: lightcoral;
+            padding: 15px;
+            font-size: 14px;
+        }
+    }
+</style>
+<body>
+    <div class="section">
+        <h2>Responsive Design</h2>
+        <p>Resize the browser window to see the background color change and text size change</p>
+    </div>
+
+    <div class="card-container">
+        <div class="card">
+            <h3>Card 1</h3>
+            <p>Some content about the first item goes here.</p>
+        </div>
+        <div class="card">
+            <h3>Card 2</h3>
+            <p>Some content about the first item goes here.</p>
+        </div>
+        <div class="card">
+            <h3>Card 3</h3>
+            <p>Some content about the first item goes here.</p>
+        </div>
+    </div>
+
+
+    <section
+      class="bg-blue-300 max-md:bg-red-300 p-10 max-md:p-4 text-center text-xl max-md:text_sm"
+    >
+      <h2 class="text-2xl font-semibold">Responsive Design</h2>
+
+      <p class="mt-2">
+        Resize the browser window to see background color change and text size
+        change
+      </p>
+    </section>
+
+    <div class="flex gap-5 p-5 flex-wrap m-5 bg-black rounded-lg">
+  <div
+    class="bg-gray-100 rounded-xl p-5 w-[30%] max-sm:w-full shadow-md text-center"
+  >
+    <h3 class="text-[#2c3e50] text-lg font-bold">Card 1</h3>
+    <p class="text-gray-700">
+      Some content about the first item goes here.
+    </p>
+  </div>
+
+  <div
+    class="bg-gray-100 rounded-xl p-5 w-[30%] max-sm:w-full shadow-md text-center"
+  >
+    <h3 class="text-[#2c3e50] text-lg font-bold">Card 2</h3>
+    <p class="text-gray-700">
+      Some content about the first item goes here.
+    </p>
+  </div>
+
+  <div
+    class="bg-gray-100 rounded-xl p-5 w-[30%] max-sm:w-full shadow-md text-center"
+  >
+    <h3 class="text-[#2c3e50] text-lg font-bold">Card 3</h3>
+    <p class="text-gray-700">
+      Some content about the first item goes here.
+    </p>
+  </div>
+</div>
+</body>
+</html>
